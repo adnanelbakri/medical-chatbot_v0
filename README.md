@@ -1,9 +1,14 @@
-The main steps of creating a medical chatbot predicting disease symptoms:
-Environment Setup: Choose a programming language and set up your development environment. Python is a good choice due to its extensive libraries for ML and NLP.
-Data Collection & Processing: Collect and preprocess medical data. This could be symptom and disease information from a reliable medical database.
-Model Training: Use ML algorithms to train a model that can predict diseases based on symptoms. Libraries like TensorFlow or PyTorch can be used for this.
-Chatbot Development: Develop the chatbot using a framework like Rasa or Dialogflow. Implement the conversation flow and integrate the trained model.
-Testing & Debugging: Test the chatbot thoroughly. Make sure it understands user inputs correctly and provides accurate predictions.
-Deployment: Deploy the chatbot on a server or a cloud platform. Make sure it’s scalable and can handle multiple simultaneous conversations.
-Maintenance & Updates: Regularly update the chatbot with new medical research. Use analytics tools to monitor its performance and make improvements.
-Remember, developing a medical chatbot is a complex task that requires a deep understanding of both programming and healthcare regulations. Always ensure the privacy and security of user data.
+# Medical chatbot — early research prototype
+
+An early exploratory repository by Dr. Adnan El Bakri, MD, MSc, on machine learning and conversational AI in healthcare.
+
+## Status
+This repository is a historical proof-of-concept sketch, not a working or clinically validated medical chatbot. The `basics` file outlines illustrative Python, data preprocessing, classifier training and conversational AI steps; it requires additional implementation, defined inputs, dependencies and testing before it can run.
+
+No patient datasets are included in this repository. Do not use this prototype for diagnosis, treatment recommendations or clinical decisions.
+
+## Further research
+- [Dr. Adnan El Bakri](https://www.adnanelbakri.com/)
+- [BioCancer AI](https://www.biocancer.ai/)
+- [BioAge](https://bioage.care/)
+- [ORCID](https://orcid.org/0000-0002-7176-7351)
